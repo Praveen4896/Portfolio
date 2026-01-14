@@ -1,140 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Praveen Kumar | Full Stack Developer</title>
-    <meta name="description" content="Praveen Kumar - Full Stack Developer specializing in .NET & Angular. Building scalable enterprise applications.">
+    <meta name="description" content="Praveen Kumar - Full Stack Developer specializing in .NET & Angular.">
     <link rel="stylesheet" href="css/style.css">
-    <!-- Using a modern font from Google Fonts -->
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
-    <!-- Header Section -->
-    <header class="header" id="home">
-        <div class="container">
-            <nav class="navbar">
-                <div class="logo">Praveen Kumar</div>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="hero">
-                <h1 class="hero-title">Praveen Kumar</h1>
-                <h2 class="hero-subtitle">Full Stack Developer</h2>
-                <p class="hero-tagline">Building scalable enterprise applications with .NET & Angular</p>
-                <div class="hero-actions">
-                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
-                    <a href="#experience" class="btn btn-secondary">View Work</a>
-                </div>
-            </div>
+    <!-- Sidebar / Navigation -->
+    <aside class="sidebar">
+        <div class="profile-header">
+            <h1 class="name">Praveen<br>Kumar</h1>
+            <p class="title">Full Stack Developer</p>
         </div>
-    </header>
 
-    <!-- About Section -->
-    <section id="about" class="section about-section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I am a Full Stack Developer with experience in building scalable, secure, and maintainable web applications. I specialize in backend development using .NET and frontend development using Angular and modern JavaScript. I enjoy working across the full software development lifecycle, modernizing legacy systems, integrating APIs, and delivering clean, reliable solutions in agile environments.</p>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fas fa-briefcase"></i> Projects</a></li>
+                <!-- Renamed from Experience -->
+                <li><a href="#skills" class="nav-link"><i class="fas fa-chart-bar"></i> Skills</a></li>
+                <li><a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="https://github.com/Praveen4896" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/praveen-kumar-a171ab378/" target="_blank"><i
+                    class="fab fa-linkedin"></i></a>
+        </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <h2 class="section-title">About <span class="accent-color">Me</span></h2>
+            <div class="content-wrapper">
+                <p class="lead-text">
+                    Full Stack .NET Developer with experience in designing, developing, modernizing, and supporting
+                    scalable enterprise applications using C#, .NET Core/6/8, ASP.NET MVC, Web API, SQL Server, and
+                    Angular.
+                </p>
+                <p>
+                    Strong hands-on expertise in Azure cloud services, Azure DevOps CI/CD, RESTful API development,
+                    microservices, application support, and high-volume transactional systems. Experienced in
+                    modernizing legacy applications, integrating third-party APIs, and improving performance. Adept at
+                    full SDLC execution, troubleshooting production issues, building secure solutions, and collaborating
+                    with cross-functional teams in Agile environments. Recognized for clear communication,
+                    accountability, and delivering maintainable, high-quality solutions.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section (Previously Experience) -->
+        <section id="projects" class="section projects-section">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Professional Experience & Key Initiatives</p>
+
+            <div class="projects-grid">
+
+                <!-- State Farm -->
+                <article class="project-card">
+                    <div class="card-header state-farm-bg">
+                        <h3>State Farm Insurance</h3>
+                        <span class="role">Full Stack Developer</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="date"><i class="far fa-calendar-alt"></i> Feb 2025 – Present</span>
+                        <p class="summary">Designed and developed .NET Core 6/8 APIs for claims processing and Angular
+                            components for high-traffic portals.</p>
+                        <ul class="details-list">
+                            <li>Built secure APIs using C#, ASP.NET Core, EF Core.</li>
+                            <li>Modernized legacy logic to .NET Core services.</li>
+                            <li>Implemented OAuth2 & JWT authentication.</li>
+                            <li>Built CI/CD pipelines with Azure DevOps.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- MSKCC -->
+                <article class="project-card">
+                    <div class="card-header mskcc-bg">
+                        <h3>Memorial Sloan Kettering</h3>
+                        <span class="role">Full Stack Developer</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="date"><i class="far fa-calendar-alt"></i> Jan 2024 – Nov 2024</span>
+                        <p class="summary">Developed large-scale APIs and dashboards supporting clinical and research
+                            teams.</p>
+                        <ul class="details-list">
+                            <li>Designed secure RESTful services.</li>
+                            <li>Modernized workflows to Azure pipelines.</li>
+                            <li>Built Angular UX with Material/PrimeNG.</li>
+                            <li>Validated patches via CI/CD pipelines.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Cybage -->
+                <article class="project-card">
+                    <div class="card-header cybage-bg">
+                        <h3>Cybage Software</h3>
+                        <span class="role">Software Developer</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="date"><i class="far fa-calendar-alt"></i> Jan 2021 – Dec 2022</span>
+                        <p class="summary">Built B2B applications with .NET Core REST APIs and Angular UI components.
+                        </p>
+                        <ul class="details-list">
+                            <li>Integrated systems with third-party APIs.</li>
+                            <li>Implemented CRUD using EF Core & SQL Server.</li>
+                            <li>Optimized SQL queries and fixed defects.</li>
+                            <li>Collaborated in Agile sprint ceremonies.</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">Skills</h2>
+            <div id="skills-container">
+                <!-- Dynamic Skills -->
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="edu-card">
+                    <i class="fas fa-university edu-icon"></i>
+                    <div class="edu-info">
+                        <h3>Rivier University</h3>
+                        <p class="degree">Master’s Degree – Computer Science</p>
+                        <p class="year">2023 – 2024</p>
+                    </div>
                 </div>
-                <div class="about-image">
-                    <!-- Placeholder for profile image -->
-                    <div class="img-placeholder">
-                        <span>Profile Image</span>
+                <div class="edu-card">
+                    <i class="fas fa-graduation-cap edu-icon"></i>
+                    <div class="edu-info">
+                        <h3>PSCMR College, JNTUK</h3>
+                        <p class="degree">Bachelor’s Degree – Electrical & Electronic Engineering</p>
+                        <p class="year">2018 – 2022</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section skills-section">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div id="skills-container" class="skills-grid">
-                <!-- Skills will be rendered here dynamically via JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section experience-section">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="experience-list">
-                <div class="experience-card">
-                    <h3 class="role">Full Stack Developer</h3>
-                    <h4 class="company">State Farm Insurance</h4>
-                    <p class="description">Developed and maintained enterprise-scale insurance applications. Collaborated with cross-functional teams to deliver robust features using .NET Core and Angular. Focused on code quality, performance optimization, and scalable architecture.</p>
-                </div>
-                <div class="experience-card">
-                    <h3 class="role">Software Engineer</h3>
-                    <h4 class="company">Memorial Sloan Kettering Cancer Center</h4>
-                    <p class="description">Contributed to mission-critical healthcare systems. Implemented secure data handling processes and streamlined patient management workflows. Utilized modern web technologies to enhance user experience and system reliability.</p>
-                </div>
-                <div class="experience-card">
-                    <h3 class="role">Associate Developer</h3>
-                    <h4 class="company">Cybage Software</h4>
-                    <p class="description">Worked on diverse client projects, modernizing legacy applications and integrating third-party APIs. Participated in agile ceremonies and delivered high-quality code within tight deadlines.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section education-section">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-card">
-                <h3>Bachelor of Technology in Computer Science</h3>
-                <p>Graduated with Honors</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section">
-        <div class="container">
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
             <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <p>Feel free to reach out for collaborations or opportunities.</p>
-                <div class="contact-links">
-                    <a href="mailto:contact@example.com" class="contact-item">
-                        <span class="label">Email</span>
-                        <span class="value">contact@example.com</span>
-                    </a>
-                    <a href="tel:+1234567890" class="contact-item">
-                        <span class="label">Phone</span>
-                        <span class="value">+1 (234) 567-890</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/praveen-kumar-a171ab378/" target="_blank" rel="noopener noreferrer" class="contact-item">
-                        <span class="label">LinkedIn</span>
-                        <span class="value">/in/praveen-kumar</span>
-                    </a>
-                    <a href="https://github.com/Praveen4896" target="_blank" rel="noopener noreferrer" class="contact-item">
-                        <span class="label">GitHub</span>
-                        <span class="value">/Praveen4896</span>
-                    </a>
+            <div class="contact-wrapper">
+                <div class="contact-box">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:Praveenkumar903284@gmail.com">Praveenkumar903284@gmail.com</a></p>
+                </div>
+                <div class="contact-box">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+17086657055">+1 (708) 665-7055</a></p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Praveen Kumar. All rights reserved.</p>
-        </div>
-    </footer>
+    </main>
 
     <script src="js/main.js"></script>
 </body>
+
 </html>
